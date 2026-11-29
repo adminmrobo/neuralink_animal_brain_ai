@@ -1,4 +1,41 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "index.html", "en": "index.en.html", "zh": "index.zh.html", "ja": "index.ja.html", "uz": "index.uz.html", "ru": "index.ru.html", "vi": "index.vi.html"}, "cur": "ko", "auto": true, "key": "neuralink_animal_brain_a_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>뉴럴링크와 동물의 뇌 — AI 연구실 해설</title>
 <meta name="description" content="뉴럴링크의 돼지·원숭이 뇌 칩 실험을 초파리·까마귀 뇌, 테슬라 자율주행·YOLO, 자율비행 드론과 한 줄로 잇는 인터랙티브 해설 페이지의 목차.">
@@ -227,7 +264,17 @@ a.card:hover,a.card:focus-visible{border-color:var(--gfp)}
 .pad{animation:pad 2.2s ease-in-out infinite alternate}
 @keyframes pad{from{transform:translateY(0)}to{transform:translateY(34px)}}
 @media (max-width:760px){.cut{grid-template-columns:96px 1fr}.cut .rep img{width:88px;height:88px}.cut .scr{grid-column:1/-1;max-width:320px;margin:0 auto;width:100%}}
-</style></head><body>
+</style><!-- lab-kg:head -->
+<meta name="citation_title" content="뉴럴링크와 동물의 뇌 — AI 연구실 해설">
+<meta name="dc.title" content="뉴럴링크와 동물의 뇌 — AI 연구실 해설">
+<meta name="dc.date" content="2026-11-29">
+<meta name="dc.language" content="ko">
+<meta name="dc.type" content="InteractiveResource">
+<meta name="citation_author" content="안상선">
+<meta name="dcterms.isPartOf" content="뉴럴링크와 동물의 뇌 — AI 연구실 해설">
+<!-- /lab-kg:head -->
+<link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html">
+</head><body>
 <nav class="top" aria-label="바로가기"><b>뉴럴링크와 동물의 뇌</b><a href="#start">시작</a><a href="#sections">섹션</a><a href="#series">시리즈</a><a href="#about">만든 사람·출처</a></nav>
 
 <!-- lab-cover -->
@@ -327,6 +374,22 @@ a.card:hover,a.card:focus-visible{border-color:var(--gfp)}
   </div>
 </div></section>
 
+<!-- lab-kg:body -->
+<section class="kgx kgx-sec" id="kg"><div class="kgx-wrap">
+<h2>지식 색인 — 이 페이지에서 찾아보기</h2>
+<p class="kgx-sub">이 페이지에 나온 개념, 방법, 생물 대응, 주장, 열린 질문을 한곳에 모았다. 검색하고, 항목을 눌러 이웃 관계를 보고, "설명 보러 가기"로 본문에 돌아간다.</p>
+<div id="kg-mount"></div>
+</div></section>
+<section class="kgx kgx-sec" id="export"><div class="kgx-wrap">
+<h2>온톨로지·서지 꾸러미 — 이 페이지의 지식을 가져가기</h2>
+<p class="kgx-sub">지식 색인을 출처와 함께 파일로 내려받는다. Zotero(BibTeX·RIS), Protégé(Turtle), Neo4j·Gephi(CSV), 여러 페이지 합치기(kg.json)에 쓴다.</p>
+<div id="export-mount"></div>
+</div></section>
+<script type="application/json" id="kg-raw">{"version":"1.0","page":"index","nodes":[{"id":"lab:method/cnn-junior","type":"Method","label":{"ko":"CNN (후배, 6-4)","en":"CNN (junior, 6-4)"},"page":"index","anchor":"#sections","level":2,"status":"known","confidence":"medium","coverage":"explained","domain":["neuro","dl","ai"],"match":[],"auto":"autokg-2026-11-24","definition":{"ko":"작은 필터가 이웃 칸을 함께 보는 합성곱 신경망. 같은 시험지에서 봉인 97.6%를 기록한 6-4의 후배다."}},{"id":"lab:method/perceptron","type":"Method","label":{"ko":"퍼셉트론","en":"Perceptron"},"page":"index","anchor":"#sections","level":2,"status":"known","confidence":"medium","coverage":"explained","domain":["dl","neuro","ml"],"match":[],"auto":"autokg-2026-11-24","definition":{"ko":"여러 입력에 가중치를 곱해 더하고 편향을 더한 뒤 시그모이드로 0~1 확률로 바꾸는 뉴런 하나."}},{"id":"lab:concept/dashboards","type":"Concept","label":{"ko":"대시보드","en":"Dashboards"},"page":"index","anchor":"#sections","level":2,"status":"known","confidence":"medium","coverage":"explained","domain":["neuro","dl","data"],"match":[],"auto":"autokg-2026-11-24"},{"id":"lab:topic/convolution","type":"Topic","label":{"ko":"합성곱·가중치 공유","en":"Convolution and weight sharing"},"page":"index","anchor":"#kg","level":3,"status":"known","confidence":"high","coverage":"mentioned","domain":["ai"],"match":[]},{"id":"lab:topic/perceptron","type":"Topic","label":{"ko":"퍼셉트론","en":"Perceptron"},"page":"index","anchor":"#kg","level":2,"status":"known","confidence":"high","coverage":"mentioned","domain":["ai"],"match":[]},{"id":"lab:topic/dashboards","type":"Topic","label":{"ko":"대시보드","en":"Dashboards"},"page":"index","anchor":"#kg","level":1,"status":"known","confidence":"high","coverage":"mentioned","domain":["data"],"match":[]}],"edges":[{"s":"lab:method/cnn-junior","p":"lab:broader","o":"lab:topic/convolution","anchor":"#sections","confidence":"medium"},{"s":"lab:method/perceptron","p":"lab:broader","o":"lab:topic/perceptron","anchor":"#sections","confidence":"medium"},{"s":"lab:concept/dashboards","p":"lab:broader","o":"lab:topic/dashboards","anchor":"#sections","confidence":"medium"}]}</script>
+<script type="application/ld+json" id="kg-ld">{"@context":{"@vocab":"urn:lab:","lab":"urn:lab:","skos":"http://www.w3.org/2004/02/skos/core#","schema":"https://schema.org/","dct":"http://purl.org/dc/terms/","prov":"http://www.w3.org/ns/prov#","rdfs":"http://www.w3.org/2000/01/rdf-schema#"},"@graph":[{"@id":"urn:lab:page/01","@type":["schema:LearningResource","schema:WebPage"],"schema:name":"뉴럴링크와 동물의 뇌 — AI 연구실 해설","schema:dateCreated":"2026-11-29","schema:version":"1.1","dct:isPartOf":"뉴럴링크와 동물의 뇌 — AI 연구실 해설","schema:about":[{"@id":"lab:method/cnn-junior"},{"@id":"lab:method/perceptron"},{"@id":"lab:concept/dashboards"}],"schema:educationalLevel":"입문~중급","dct:source":[]},{"@id":"lab:method/cnn-junior","@type":["lab:Method","skos:Concept"],"skos:prefLabel":[{"@value":"CNN (후배, 6-4)","@language":"ko"},{"@value":"CNN (junior, 6-4)","@language":"en"}],"skos:definition":[{"@value":"작은 필터가 이웃 칸을 함께 보는 합성곱 신경망. 같은 시험지에서 봉인 97.6%를 기록한 6-4의 후배다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"medium","lab:coverage":"explained","lab:page":"index","lab:anchor":"#sections","lab:broader":[{"@id":"lab:topic/convolution"}],"skos:broader":[{"@id":"lab:topic/convolution"}]},{"@id":"lab:method/perceptron","@type":["lab:Method","skos:Concept"],"skos:prefLabel":[{"@value":"퍼셉트론","@language":"ko"},{"@value":"Perceptron","@language":"en"}],"skos:definition":[{"@value":"여러 입력에 가중치를 곱해 더하고 편향을 더한 뒤 시그모이드로 0~1 확률로 바꾸는 뉴런 하나.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"medium","lab:coverage":"explained","lab:page":"index","lab:anchor":"#sections","lab:broader":[{"@id":"lab:topic/perceptron"}],"skos:broader":[{"@id":"lab:topic/perceptron"}]},{"@id":"lab:concept/dashboards","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"대시보드","@language":"ko"},{"@value":"Dashboards","@language":"en"}],"lab:level":2,"lab:status":"known","lab:confidence":"medium","lab:coverage":"explained","lab:page":"index","lab:anchor":"#sections","lab:broader":[{"@id":"lab:topic/dashboards"}],"skos:broader":[{"@id":"lab:topic/dashboards"}]},{"@id":"lab:topic/convolution","@type":["lab:Topic","skos:Concept"],"skos:prefLabel":[{"@value":"합성곱·가중치 공유","@language":"ko"},{"@value":"Convolution and weight sharing","@language":"en"}],"lab:level":3,"lab:status":"known","lab:confidence":"high","lab:coverage":"mentioned","lab:page":"index","lab:anchor":"#kg"},{"@id":"lab:topic/perceptron","@type":["lab:Topic","skos:Concept"],"skos:prefLabel":[{"@value":"퍼셉트론","@language":"ko"},{"@value":"Perceptron","@language":"en"}],"lab:level":2,"lab:status":"known","lab:confidence":"high","lab:coverage":"mentioned","lab:page":"index","lab:anchor":"#kg"},{"@id":"lab:topic/dashboards","@type":["lab:Topic","skos:Concept"],"skos:prefLabel":[{"@value":"대시보드","@language":"ko"},{"@value":"Dashboards","@language":"en"}],"lab:level":1,"lab:status":"known","lab:confidence":"high","lab:coverage":"mentioned","lab:page":"index","lab:anchor":"#kg"}]}</script>
+<script type="application/json" id="refs-csl">[]</script>
+<script type="application/json" id="page-meta">{"title":"뉴럴링크와 동물의 뇌 — AI 연구실 해설","number":"01","series":"뉴럴링크와 동물의 뇌 — AI 연구실 해설","date":"2026-11-29","version":"1.1","creator":[{"name":"안상선","role":"author"}],"contributor":[{"name":"AI 보조 제작","role":"assistant"}],"about":["lab:method/cnn-junior","lab:method/perceptron","lab:concept/dashboards"],"basedOn":[],"educationalLevel":"입문~중급","license":"","url":"https://adminmrobo.github.io/neuralink_animal_brain_ai/index.html","registry":"KG_00_registry 0.3","seeAlso":"","suggestedCitation":"안상선 (2026). 뉴럴링크와 동물의 뇌 — AI 연구실 해설. 뉴럴링크와 동물의 뇌 — AI 연구실 해설, v1.1."}</script>
+<!-- /lab-kg:body -->
 <footer id="about"><div class="wrap">
   <h3>만든 사람</h3><p>글 · 안상선 ((주)M-Robo 대표)</p>
   <h3>주요 출처</h3>
@@ -367,4 +430,7 @@ a.card:hover,a.card:focus-visible{border-color:var(--gfp)}
   setOn(on); show(0);
 })();
 </script>
+<!-- lab-kg:script -->
+<script src="kg/kgx.js"></script>
+<!-- /lab-kg:script -->
 </body></html>
