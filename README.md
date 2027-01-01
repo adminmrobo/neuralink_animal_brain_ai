@@ -8,7 +8,7 @@
 
 ![표지 — 블록 들판의 네 캐릭터와 초파리·까마귀·돼지·원숭이, 신호가 주판봇으로 모인다](assets/img/cover_4.webp)
 
-**AI 연구실 해설 대시보드 · 초파리 특별편 4** — 글 · 안상선 ((주)M-Robo 대표)
+**AI 연구실 해설 대시보드 · 초파리 특별편 · 별편** — 글 · 안상선 ((주)M-Robo 대표)
 
 일론 머스크가 세운 뉴럴링크가 돼지(2020)·원숭이(2021) 뇌에 칩을 심은 실험을, 초파리 배선도 시뮬레이션, 까마귀 뇌 연구, 테슬라 자율주행·YOLO, 자율비행 드론 설계까지 **한 줄의 파이프**(감각 → 인코더 → 뇌/모델 → 해독기 → 행동)로 나란히 놓고 직접 돌려 보는 인터랙티브 한국어 해설입니다. 박사 · 조수(하루) · 초파리 연구원 · 주판봇이 진행합니다.
 
@@ -98,7 +98,7 @@
 
 ![Cover — four characters in a block field with fruit fly, crow, pig, and monkey, signals gathering into AbaBot](assets/img/cover_4.webp)
 
-**AI Lab Explainer Dashboard · Fruit Fly Special 4** — by Ahn Sangsun (CEO, M-Robo Inc.)
+**AI Lab Explainer Dashboard · Fruit Fly Special · Extra** — by Ahn Sangsun (CEO, M-Robo Inc.)
 
 An interactive English explainer that puts Neuralink's pig (2020) and monkey (2021) brain-chip experiments, the fruit fly wiring simulation, crow brain research, Tesla self-driving and YOLO, and autonomous drone design side by side as **one line of pipeline** (senses → encoder → brain/model → decoder → action), which you can run yourself. The Doctor, the Assistant (Haru), the Fruit Fly Researcher, and AbaBot host.
 
@@ -188,7 +188,7 @@ Neuralink, Tesla, and Minecraft are trademarks of their respective companies, an
 
 ![封面 — 方块原野上的四个角色与果蝇·乌鸦·猪·猴，信号汇集到算盘宝](assets/img/cover_4.webp)
 
-**AI实验室解说仪表板 · 果蝇特别篇4** — 作者 Ahn Sangsun（M-Robo 公司 CEO）
+**AI实验室解说仪表板 · 果蝇特别篇 · 番外** — 作者 Ahn Sangsun（M-Robo 公司 CEO）
 
 这是一篇韩文交互解说：把伊隆·马斯克创办的Neuralink在猪（2020）、猴子（2021）大脑中植入芯片的实验，与果蝇连接图模拟、乌鸦大脑研究、特斯拉自动驾驶与YOLO，以及自主飞行无人机设计，用**一条管道**（感觉 → 编码器 → 大脑/模型 → 解码器 → 行动）并排放在一起，亲自运行。由博士、助手（Haru）、果蝇研究员、算盘宝主持。
 
@@ -278,7 +278,7 @@ Neuralink、特斯拉、Minecraft为各公司的商标，本仓库与这些公�
 
 ![表紙 — ブロックの原っぱの四人のキャラクターと、ショウジョウバエ・カラス・ブタ・サル、信号がアバボットに集まる](assets/img/cover_4.webp)
 
-**AI研究室解説ダッシュボード · ショウジョウバエ特別編 4** — 文 · Ahn Sangsun（株式会社M-Robo 代表）
+**AI研究室解説ダッシュボード · ショウジョウバエ特別編 · 番外** — 文 · Ahn Sangsun（株式会社M-Robo 代表）
 
 イーロン・マスクが立ち上げたニューラリンクが、ブタ（2020）・サル（2021）の脳にチップを埋め込んだ実験を、ショウジョウバエの配線図シミュレーション、カラスの脳研究、テスラの自動運転・YOLO、そして自律飛行ドローンの設計まで **一本の線のパイプ**（感覚 → エンコーダ → 脳/モデル → デコーダ → 行動）で並べ、実際に動かして比べるインタラクティブな日本語解説です。博士 · 助手（ハル）· 初期ショウジョウバエ研究員 · アバボットが進行します。
 
@@ -368,7 +368,7 @@ Neuralink、特斯拉、Minecraft为各公司的商标，本仓库与这些公�
 
 ![Muqova — blok dalasida to‘rt personaj, pashsha, qarg‘a, cho‘chqa va maymun, signallar AbaBot ga yig‘iladi](assets/img/cover_4.webp)
 
-**AI laboratoriyasi tushuntirish paneli · Pashsha maxsus son 4** — muallif · Ahn Sangsun (M-Robo kompaniyasi rahbari)
+**AI laboratoriyasi tushuntirish paneli · Pashsha maxsus son · qoʻshimcha** — muallif · Ahn Sangsun (M-Robo kompaniyasi rahbari)
 
 Ilon Mask asos solgan Neuralinkning cho‘chqa (2020) va maymun (2021) miyasiga chip qo‘ygan tajribasini, pashsha simlar xaritasi simulyatsiyasi, qarg‘a miya tadqiqoti, Tesla avtonom haydashi va YOLO, avtonom parvoz drone loyihasigacha **bitta quvur** (sezgi → kodlovchi → miya/model → dekoder → harakat) bo‘yicha qatorlab, o‘zingiz ishga tushirib ko‘radigan interaktiv o‘zbekcha tushuntirish. Doktor · yordamchi (Haru) · pashsha tadqiqotchisi · AbaBot olib boradi.
 
@@ -458,7 +458,7 @@ Neuralink, Tesla va Minecraft — tegishli kompaniyalarning savdo belgilari; bu 
 
 ![Обложка — четыре персонажа на блочном поле, дрозофила, ворона, свинья и обезьяна, сигналы сходятся к АбаБоту](assets/img/cover_4.webp)
 
-**Панель пояснений AI-лаборатории · Специальный выпуск о дрозофиле 4** — текст · Ahn Sangsun (генеральный директор M-Robo)
+**Панель пояснений AI-лаборатории · Специальный выпуск о дрозофиле · дополнение** — текст · Ahn Sangsun (генеральный директор M-Robo)
 
 Интерактивное пояснение на корейском: эксперименты Neuralink (свинья в 2020, обезьяна в 2021) с чипами в мозгу, симуляция схемы мозга дрозофилы, исследование мозга вороны, автопилот Tesla и YOLO и проект дрона-автопилота — всё в **одной линии** (ощущение → кодировщик → мозг/модель → декодер → действие), которую можно запускать прямо на странице. Ведут Доктор, ассистент (Хару), Исследователь-дрозофила и АбаБот.
 
@@ -548,7 +548,7 @@ Neuralink, Tesla и Minecraft — торговые марки соответст
 
 ![Bìa — bốn nhân vật trên cánh đồng khối, ruồi giấm, quạ, lợn và khỉ, tín hiệu hội tụ về AbaBot](assets/img/cover_4.webp)
 
-**Bảng giải thích Phòng thí nghiệm AI · Đặc biệt Ruồi giấm 4** — Viết bởi Ahn Sangsun (Giám đốc điều hành M-Robo)
+**Bảng giải thích Phòng thí nghiệm AI · Đặc biệt Ruồi giấm · Ngoại truyện** — Viết bởi Ahn Sangsun (Giám đốc điều hành M-Robo)
 
 Đây là phần giải thích tương tác tiếng Hàn, đặt thí nghiệm chip Neuralink của Elon Musk trên não lợn (2020) và khỉ (2021), mô phỏng dây nối não ruồi giấm, nghiên cứu não quạ, lái tự động Tesla và YOLO, cho đến thiết kế máy bay không người lái tự hành lên **một dòng đường ống** (cảm biến → bộ mã hóa → não/mô hình → bộ giải mã → hành động) và tự chạy thử. Tiến sĩ · trợ lý (Haru) · Nhà nghiên cứu Ruồi giấm · AbaBot dẫn dắt.
 
